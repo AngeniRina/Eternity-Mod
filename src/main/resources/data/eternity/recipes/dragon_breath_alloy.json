@@ -1,0 +1,12 @@
+{
+  "type": "eternity:eternity_foundry",
+  "ingredients": [
+    { "item": "minecraft:netherite_ingot" },
+    { "item": "minecraft:dragon_breath" },
+    { "item": "eternity:metal_amalgam" }
+  ],
+  "output": {
+    "item": "eternity:dragon_breath_alloy_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "itemGroup.eternity_tab": "Eternity Tab",
+
+  "item.eternity.extraction_substance": "Extraction Substance",
+  "item.eternity.soul_essence": "Soul Essence",
+  "item.eternity.metal_amalgam": "Metal Amalgam",
+
+  "item.eternity.dragon_breath_alloy_ingot": "Dragon-breath Alloy Ingot",
+  "item.eternity.soul_energy_alloy_ingot": "Soul-energy Alloy Ingot",
+  "item.eternity.eternal_alloy_ingot": "Eternal Alloy Ingot",
+
+  "block.eternity.dragon_breath_alloy_block": "Dragon-breath Alloy Block",
+  "block.eternity.soul_energy_alloy_block": "Soul-energy Alloy Block",
+  "block.eternity.eternal_alloy_block": "Eternal Alloy Block",
+
+  "item.eternity.chain_armor_core": "Armor Core [Chainmail]",
+  "item.eternity.iron_armor_core": "Armor Core [Iron]",
+  "item.eternity.gold_armor_core": "Armor Core [Gold]",
+  "item.eternity.diamond_armor_core": "Armor Core [Diamond]",
+  "item.eternity.netherite_armor_core": "Armor Core [Netherite]",
+  "item.eternity.dragon_breath_armor_core": "Armor Core [Dragon-breath]",
+  "item.eternity.soul_energy_armor_core": "Armor Core [Soul-energy]",
+  "item.eternity.eternal_armor_core": "Armor Core [Eternal]",
+
+  "item.eternity.dragon_breath_helmet": "Dragon-breath Helmet",
+  "item.eternity.dragon_breath_chestplate": "Dragon-breath Chestplate",
+  "item.eternity.dragon_breath_leggings": "Dragon-breath Leggings",
+  "item.eternity.dragon_breath_boots": "Dragon-breath Boots",
+
+  "item.eternity.soul_energy_helmet": "Soul-energy Helmet",
+  "item.eternity.soul_energy_chestplate": "Soul-energy Chestplate",
+  "item.eternity.soul_energy_leggings": "Soul-energy Leggings",
+  "item.eternity.soul_energy_boots": "Soul-energy Boots",
+
+  "item.eternity.eternal_helmet": "Eternal Helmet",
+  "item.eternity.eternal_chestplate": "Eternal Chestplate",
+  "item.eternity.eternal_leggings": "Eternal Leggings",
+  "item.eternity.eternal_boots": "Eternal Boots",
+
+  "item.eternity.binding_soul_energy": "Binding Soul Energy",
+
+  "item.eternity.fire_resistance_essence": "Fire Resistance Essence",
+  "item.eternity.night_vision_essence": "Night Vision Essence",
+  "item.eternity.strength_essence": "Strength Essence",
+  "item.eternity.regeneration_essence": "Regeneration Essence",
+  "item.eternity.speed_essence": "Speed Essence",
+  "item.eternity.jump_boost_essence": "Jump Boost Essence",
+  "item.eternity.water_lung_essence": "Water Lung Essence",
+  "item.eternity.resistance_essence": "Resistance Essence",
+
+  "item.eternity.protection_cipher": "Protection Cipher",
+  "item.eternity.fire_protection_cipher": "Fire Protection Cipher",
+  "item.eternity.blast_protection_cipher": "Blast Protection Cipher",
+  "item.eternity.projectile_protection_cipher": "Projectile Protection Cipher",
+  "item.eternity.thorns_cipher": "Thorns Cipher",
+  "item.eternity.unbreaking_cipher": "Unbreaking Cipher",
+  "item.eternity.feather_falling_cipher": "Feather Falling Cipher",
+  "item.eternity.respiration_cipher": "Respiration Cipher",
+  "item.eternity.aqua_affinity_cipher": "Aqua Affinity Cipher",
+  "item.eternity.depth_strider_cipher": "Depth Strider Cipher",
+  "item.eternity.frost_walker_cipher": "Frost Walker Cipher",
+  "item.eternity.soul_speed_cipher": "Soul Speed Cipher",
+
+  "item.eternity.dragon_breath_sword": "Dragon-breath Alloy Sword",
+  "item.eternity.dragon_breath_pickaxe": "Dragon-breath Alloy Pickaxe",
+  "item.eternity.dragon_breath_axe": "Dragon-breath Alloy Axe",
+  "item.eternity.dragon_breath_shovel": "Dragon-breath Alloy Shovel",
+  "item.eternity.dragon_breath_hoe": "Dragon-breath Alloy Hoe",
+
+  "item.eternity.soul_energy_sword": "Soul-energy Alloy Sword",
+  "item.eternity.soul_energy_pickaxe": "Soul-energy Alloy Pickaxe",
+  "item.eternity.soul_energy_axe": "Soul-energy Alloy Axe",
+  "item.eternity.soul_energy_shovel": "Soul-energy Alloy Shovel",
+  "item.eternity.soul_energy_hoe": "Soul-energy Alloy Hoe",
+
+  "item.eternity.eternal_sword": "Eternal Alloy Sword",
+  "item.eternity.eternal_pickaxe": "Eternal Alloy Pickaxe",
+  "item.eternity.eternal_axe": "Eternal Alloy Axe",
+  "item.eternity.eternal_shovel": "Eternal Alloy Shovel",
+  "item.eternity.eternal_hoe": "Eternal Alloy Hoe",
+
+  "block.eternity.eternity_foundry": "Eternity Foundry",
+  "block.eternity.core_upgrade_table": "Core Upgrade Table",
+
+  "message.eternity.core_activated": "The folded battle armor has been unfolded！",
+  "message.eternity.core_recalled": "The stackable battle armor has been recalled！",
+  "message.eternity.armor_slots_not_empty": "Unable to deploy the Battle Armor! Please ensure that you are not wearing any equipment！",
+  "message.eternity.core_broken": "Insufficient core energy, unable to maintain the battle armor！",
+  "message.eternity.core_shattered": "The core is damaged!",
+
+  "item.eternity.eternal_fragment": "eternal fragment",
+  "item.eternity.weak_soul_energy": "weak soul energy",
+  "item.eternity.solidified_soul_energy": "solidified soul energy",
+  "item.eternity.essence_soul_matter": "essence soul matter",
+  "item.eternity.concentrated_soul_matter": "concentrated soul matter",
+  "item.eternity.soul_matter_colloid": "soul matter colloid"
+}

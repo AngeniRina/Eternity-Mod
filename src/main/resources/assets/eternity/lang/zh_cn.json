@@ -1,0 +1,97 @@
+{
+  "itemGroup.eternity_tab": "永恒",
+
+  "item.eternity.extraction_substance": "抽离质",
+  "item.eternity.soul_essence": "魂之精华",
+  "item.eternity.metal_amalgam": "金属融合物",
+
+  "item.eternity.dragon_breath_alloy_ingot": "龙息合金锭",
+  "item.eternity.soul_energy_alloy_ingot": "魂能合金锭",
+  "item.eternity.eternal_alloy_ingot": "永恒合金锭",
+
+  "block.eternity.dragon_breath_alloy_block": "龙息合金块",
+  "block.eternity.soul_energy_alloy_block": "魂能合金块",
+  "block.eternity.eternal_alloy_block": "永恒合金块",
+
+  "item.eternity.chain_armor_core": "叠式战铠核心 [锁链]",
+  "item.eternity.iron_armor_core": "叠式战铠核心 [铁]",
+  "item.eternity.gold_armor_core": "叠式战铠核心 [金]",
+  "item.eternity.diamond_armor_core": "叠式战铠核心 [钻石]",
+  "item.eternity.netherite_armor_core": "叠式战铠核心 [下界合金]",
+  "item.eternity.dragon_breath_armor_core": "叠式战铠核心 [龙息合金]",
+  "item.eternity.soul_energy_armor_core": "叠式战铠核心 [魂能合金]",
+  "item.eternity.eternal_armor_core": "叠式战铠核心 [永恒合金]",
+
+  "item.eternity.dragon_breath_helmet": "龙息头盔",
+  "item.eternity.dragon_breath_chestplate": "龙息胸甲",
+  "item.eternity.dragon_breath_leggings": "龙息护腿",
+  "item.eternity.dragon_breath_boots": "龙息靴子",
+
+  "item.eternity.soul_energy_helmet": "魂能头盔",
+  "item.eternity.soul_energy_chestplate": "魂能胸甲",
+  "item.eternity.soul_energy_leggings": "魂能护腿",
+  "item.eternity.soul_energy_boots": "魂能靴子",
+
+  "item.eternity.eternal_helmet": "永恒头盔",
+  "item.eternity.eternal_chestplate": "永恒胸甲",
+  "item.eternity.eternal_leggings": "永恒护腿",
+  "item.eternity.eternal_boots": "永恒靴子",
+
+  "item.eternity.binding_soul_energy": "接合魂能",
+
+  "item.eternity.fire_resistance_essence": "抗火精华",
+  "item.eternity.night_vision_essence": "夜视精华",
+  "item.eternity.strength_essence": "力量精华",
+  "item.eternity.regeneration_essence": "生命恢复精华",
+  "item.eternity.speed_essence": "速度精华",
+  "item.eternity.jump_boost_essence": "跳跃提升精华",
+  "item.eternity.water_lung_essence": "水肺精华",
+  "item.eternity.resistance_essence": "抗性提升精华",
+
+  "item.eternity.protection_cipher": "保护密文",
+  "item.eternity.fire_protection_cipher": "火焰保护密文",
+  "item.eternity.blast_protection_cipher": "爆炸保护密文",
+  "item.eternity.projectile_protection_cipher": "弹射物保护密文",
+  "item.eternity.thorns_cipher": "荆棘密文",
+  "item.eternity.unbreaking_cipher": "耐久密文",
+  "item.eternity.feather_falling_cipher": "摔落缓冲密文",
+  "item.eternity.respiration_cipher": "水下呼吸密文",
+  "item.eternity.aqua_affinity_cipher": "水下速掘密文",
+  "item.eternity.depth_strider_cipher": "深海探索者密文",
+  "item.eternity.frost_walker_cipher": "冰霜行者密文",
+  "item.eternity.soul_speed_cipher": "灵魂行者密文",
+
+  "item.eternity.dragon_breath_sword": "龙息合金剑",
+  "item.eternity.dragon_breath_pickaxe": "龙息合金镐",
+  "item.eternity.dragon_breath_axe": "龙息合金斧",
+  "item.eternity.dragon_breath_shovel": "龙息合金铲",
+  "item.eternity.dragon_breath_hoe": "龙息合金锄",
+
+  "item.eternity.soul_energy_sword": "魂能合金剑",
+  "item.eternity.soul_energy_pickaxe": "魂能合金镐",
+  "item.eternity.soul_energy_axe": "魂能合金斧",
+  "item.eternity.soul_energy_shovel": "魂能合金铲",
+  "item.eternity.soul_energy_hoe": "魂能合金锄",
+
+  "item.eternity.eternal_sword": "永恒合金剑",
+  "item.eternity.eternal_pickaxe": "永恒合金镐",
+  "item.eternity.eternal_axe": "永恒合金斧",
+  "item.eternity.eternal_shovel": "永恒合金铲",
+  "item.eternity.eternal_hoe": "永恒合金锄",
+
+  "block.eternity.eternity_foundry": "永恒铸造炉",
+  "block.eternity.core_upgrade_table": "核心升级台",
+
+  "message.eternity.core_activated": "已展开叠式战铠！",
+  "message.eternity.core_recalled": "已召回叠式战铠！",
+  "message.eternity.armor_slots_not_empty": "无法展开战铠！请确保身上没有穿戴任何装备！",
+  "message.eternity.core_broken": "核心能量不足，无法展开战铠！",
+  "message.eternity.core_shattered": "核心已破损！",
+
+  "item.eternity.eternal_fragment": "永恒碎片",
+  "item.eternity.weak_soul_energy": "微弱魂能",
+  "item.eternity.solidified_soul_energy": "凝实魂能",
+  "item.eternity.essence_soul_matter": "精华魂质",
+  "item.eternity.concentrated_soul_matter": "浓缩魂质",
+  "item.eternity.soul_matter_colloid": "魂质胶体"
+}

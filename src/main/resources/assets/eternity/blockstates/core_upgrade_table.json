@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "eternity:block/core_upgrade_table" },
+    "facing=south": { "model": "eternity:block/core_upgrade_table", "y": 180 },
+    "facing=east":  { "model": "eternity:block/core_upgrade_table", "y": 90 },
+    "facing=west":  { "model": "eternity:block/core_upgrade_table", "y": 270 }
+  }
+}

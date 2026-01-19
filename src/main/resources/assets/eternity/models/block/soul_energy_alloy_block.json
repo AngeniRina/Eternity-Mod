@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "eternity:block/soul_energy_alloy_block"
+  }
+}

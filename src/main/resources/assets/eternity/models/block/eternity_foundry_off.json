@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top":    "eternity:block/eternity_foundry_top",
+    "bottom": "eternity:block/eternity_foundry_bottom",
+    "side":   "eternity:block/eternity_foundry_side",
+    "front":  "eternity:block/eternity_foundry_front_off"
+  }
+}

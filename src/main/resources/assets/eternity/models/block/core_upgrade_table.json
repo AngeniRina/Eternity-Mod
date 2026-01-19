@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top":    "eternity:block/core_upgrade_table_top",
+    "front":  "eternity:block/core_upgrade_table_front",
+    "side":   "eternity:block/core_upgrade_table_side",
+    "bottom": "eternity:block/core_upgrade_table_bottom"
+  }
+}

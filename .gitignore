@@ -1,0 +1,23 @@
+# Gradle 缓存和构建产物
+.gradle/
+build/
+
+# 这里的 run 文件夹是游戏运行生成的存档和日志，不要上传
+run/
+out/
+
+# IDE 配置文件 (IntelliJ IDEA)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse 配置文件
+.classpath
+.project
+.settings/
+bin/
+
+# 系统缓存
+.DS_Store
+Thumbs.db

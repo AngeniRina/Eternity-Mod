@@ -1,0 +1,12 @@
+{
+  "type": "eternity:eternity_foundry",
+  "ingredients": [
+    { "item": "eternity:soul_energy_alloy_ingot" },
+    { "item": "eternity:eternal_fragment" },
+    { "item": "eternity:eternal_fragment" }
+  ],
+  "output": {
+    "item": "eternity:eternal_alloy_ingot",
+    "count": 1
+  }
+}

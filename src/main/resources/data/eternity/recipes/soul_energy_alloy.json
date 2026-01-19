@@ -1,0 +1,12 @@
+{
+  "type": "eternity:eternity_foundry",
+  "ingredients": [
+    { "item": "eternity:dragon_breath_alloy_ingot" },
+    { "item": "eternity:concentrated_soul_matter" },
+    { "item": "eternity:extraction_substance" }
+  ],
+  "output": {
+    "item": "eternity:soul_energy_alloy_ingot",
+    "count": 2
+  }
+}
